@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            // TODO: Add code to check answers to questions
+
+            document.addEventListener('DOMContentLoaded', function() {
+                let button1 = document.querySelector('#one');
+                let button2 = document.querySelector('#two');
+                let button3 = document.querySelector('#three');
+                let button4 = document.querySelector('#four');
+
+                button1.addEventListener('click', function() {
+                    button1.style.backgroundColor = 'red';
+                    button2.style.backgroundColor = '#d9edff';
+                    button3.style.backgroundColor = '#d9edff';
+                    button4.style.backgroundColor = '#d9edff';
+                    document.querySelector('#text').innerText = 'incorrect';
+                });
+
+
+                button2.addEventListener('click', function() {
+                    button1.style.backgroundColor = '#d9edff';
+                    button2.style.backgroundColor = 'red';
+                    button3.style.backgroundColor = '#d9edff';
+                    button4.style.backgroundColor = '#d9edff';
+                    document.querySelector('#text').innerText = 'incorrect';
+                });
+
+
+                button3.addEventListener('click', function() {
+                    button1.style.backgroundColor = '#d9edff';
+                    button2.style.backgroundColor = '#d9edff';
+                    button3.style.backgroundColor = 'green';
+                    button4.style.backgroundColor = '#d9edff';
+                    document.querySelector('#text').innerText = 'correct';
+                });
+
+
+                button4.addEventListener('click', function() {
+                    button1.style.backgroundColor = '#d9edff';
+                    button2.style.backgroundColor = '#d9edff';
+                    button3.style.backgroundColor = '#d9edff';
+                    button4.style.backgroundColor = 'red';
+                    document.querySelector('#text').innerText = 'incorrect';
+                });
+
+                let button = document.querySelector('#C');
+                button.addEventListener('click', function() {
+                    let Enter = document.querySelector('input');
+                    let result = Enter.value.toUpperCase();
+                    if (result == 'INDIA') {
+                        Enter.style.backgroundColor = 'green';
+                        document.querySelector('#text1').innerText = 'Correct!';
+                    }
+                    else {
+                        Enter.style.backgroundColor = 'red';
+                        document.querySelector('#text1').innerText = 'Incorrect';
+                    }
+                });
+            });
+
+
+        </script>
+    </head>
+
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>Part 1: Multiple Choice </h2>
+                <hr>
+                <!-- TODO: Add multiple choice question here -->
+
+                <h3>Which among the following has maximum number of IPL trophees?</h3>
+
+                <button id="one">RCB</button>
+                <button id="two">DC</button>
+                <button id="three">MI</button>
+                <button id="four">KKR</button>
+                <h4 id="text" style="text-align: center"></h4>
+            </div>
+
+            <div class="section"
+                style="background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20240827/pngtree-blue-gradient-wavy-background-vector-image_16153040.jpg)">
+                <h2>Part 2: Free Response</h2>
+                <hr>
+                <!-- TODO: Add free response question here -->
+                <h3>For which Country Rohit sharma play's?</h3>
+                <form method="get">
+                    <input placeholder="Enter"></input>
+                    <button id="C" type="button">Confirm</button>
+                    <h4 id="text1" style="text-align: center"></h4>
+                </form>
+            </div>
+        </div>
+    </body>
+
+</html>

@@ -1,0 +1,23 @@
+HTML Tags Used:
+1. <nav> - Used to create breadcrumb navigation links between pages
+2. <ol> - Used to create ordered lists for content sections
+3. <table> - Used in index1.html to display major IT companies in Hinjawadi
+4. <div> - Used to group and style sections of content throughout all pages
+5. <a> - Used for hyperlinks in the breadcrumb navigation
+6. <p> - Used to display descriptive paragraphs about artists, IT parks, and Mumbai Indians
+7. <h3> - Used for main headings like page titles
+8. <h5> - Used for subheadings within content sections
+9. <span> - Used for inline styling elements like badges and dark footer bar
+10. <button> - Used in index1.html for the "Explore something new!" interactive button
+
+CSS Properties Used:
+1. background-color - Used to set background colors for sections like .head, .mi, and .bana
+2. padding - Used to add spacing inside elements across all classes
+3. font-weight - Used in the button style to make text bold
+4. border-radius - Used in the button style to give rounded corners
+5. transition - Used in the button style for smooth hover color animations
+
+JavaScript and Bootstrap:
+Bootstrap was used to style components like breadcrumb navigation, alert boxes,
+spinner/loading indicators, tables, and badges, while the Bootstrap JS bundle was
+included to enable interactive components across all pages.
